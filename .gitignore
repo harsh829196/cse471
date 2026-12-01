@@ -1,0 +1,47 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Datasets (raw and processed images)
+data/raw/
+data/processed/
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+*.mov
+
+# Model Checkpoints & Cached Feature Arrays
+outputs/checkpoints/
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.npz
+*.csv
+
+# Keep evaluation summaries/plots if desired, or uncomment below to ignore all outputs:
+# outputs/
+
+# Environment Variables & Logs
+.env
+.env.*
+*.log
+.matplotlib/

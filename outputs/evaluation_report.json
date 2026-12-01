@@ -1,0 +1,183 @@
+{
+  "test_samples": 45,
+  "classification_models": {
+    "rf_baseline": {
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0,
+      "precision_weighted": 1.0,
+      "recall_weighted": 1.0,
+      "f1_weighted": 1.0,
+      "roc_auc_macro": 1.0,
+      "pr_auc_macro": 1.0,
+      "latency_ms_per_image": 0.9024203778406243,
+      "fps": 1108.1310047462262,
+      "confusion_matrix": [
+        [
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          15
+        ]
+      ],
+      "per_class": {
+        "normal": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "fire": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "smoke": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        }
+      }
+    },
+    "cnn": {
+      "accuracy": 0.8666666666666667,
+      "precision_macro": 0.8819776714513557,
+      "recall_macro": 0.8666666666666667,
+      "f1_macro": 0.8642533936651584,
+      "precision_weighted": 0.8819776714513557,
+      "recall_weighted": 0.8666666666666667,
+      "f1_weighted": 0.8642533936651584,
+      "roc_auc_macro": 0.9762962962962963,
+      "pr_auc_macro": 0.9509915211875996,
+      "latency_ms_per_image": 13.600879622228806,
+      "fps": 73.52465632925937,
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          1
+        ],
+        [
+          0,
+          15,
+          0
+        ],
+        [
+          5,
+          0,
+          10
+        ]
+      ],
+      "per_class": {
+        "normal": {
+          "precision": 0.7368421052631579,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.8235294117647058,
+          "support": 15.0
+        },
+        "fire": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "smoke": {
+          "precision": 0.9090909090909091,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.7692307692307693,
+          "support": 15.0
+        }
+      }
+    },
+    "hybrid": {
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0,
+      "precision_weighted": 1.0,
+      "recall_weighted": 1.0,
+      "f1_weighted": 1.0,
+      "roc_auc_macro": 1.0,
+      "pr_auc_macro": 1.0,
+      "latency_ms_per_image": 10.985971288917224,
+      "fps": 91.02517872123074,
+      "confusion_matrix": [
+        [
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          15
+        ]
+      ],
+      "per_class": {
+        "normal": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "fire": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "smoke": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        }
+      }
+    }
+  },
+  "localization": {
+    "iou_threshold": 0.5,
+    "evaluated_hazard_images": 30,
+    "mAP_50": 0.4038720644433491,
+    "mean_matched_iou": 0.7108980788287866,
+    "per_class": {
+      "fire": {
+        "gt_count": 15.0,
+        "pred_count": 26.0,
+        "tp": 14.0,
+        "precision": 0.5384615659713745,
+        "recall": 0.9333333373069763,
+        "mean_iou": 0.6820186116421486,
+        "ap_50": 0.725925941378982
+      },
+      "smoke": {
+        "gt_count": 20.0,
+        "pred_count": 22.0,
+        "tp": 6.0,
+        "precision": 0.27272728085517883,
+        "recall": 0.30000001192092896,
+        "mean_iou": 0.7782835022642759,
+        "ap_50": 0.08181818750771619
+      }
+    }
+  },
+  "best_detector_checkpoint": "/Users/harshvardhansingh/cse471/outputs/checkpoints/hybrid_best.pt",
+  "plots_dir": "/Users/harshvardhansingh/cse471/outputs/plots"
+}

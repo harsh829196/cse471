@@ -1,0 +1,3695 @@
+{
+  "train": [
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0041.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          59,
+          96,
+          128,
+          181,
+          "smoke"
+        ],
+        [
+          134,
+          108,
+          191,
+          200,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0077.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0046.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          67,
+          119,
+          122,
+          209,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0058.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          109,
+          87,
+          159,
+          195,
+          "smoke"
+        ],
+        [
+          134,
+          44,
+          186,
+          155,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0099.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          107,
+          145,
+          165,
+          227,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0016.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          95,
+          138,
+          135,
+          235,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0088.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          151,
+          68,
+          201,
+          162,
+          "smoke"
+        ],
+        [
+          155,
+          140,
+          195,
+          220,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0003.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          129,
+          72,
+          200,
+          153,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0004.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0046.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0066.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0061.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0062.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          50,
+          114,
+          116,
+          209,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0026.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          70,
+          97,
+          145,
+          218,
+          "smoke"
+        ],
+        [
+          158,
+          109,
+          207,
+          207,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0013.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          145,
+          88,
+          202,
+          167,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0015.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0081.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0064.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          124,
+          82,
+          164,
+          165,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0079.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          93,
+          89,
+          141,
+          144,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0084.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          153,
+          52,
+          220,
+          142,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0005.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0003.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          142,
+          94,
+          189,
+          187,
+          "smoke"
+        ],
+        [
+          118,
+          108,
+          164,
+          196,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0037.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          63,
+          54,
+          118,
+          151,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0035.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0072.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0012.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          78,
+          115,
+          123,
+          202,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0090.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0025.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          47,
+          71,
+          108,
+          176,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0036.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          104,
+          82,
+          153,
+          169,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0081.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          41,
+          29,
+          109,
+          143,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0060.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          59,
+          67,
+          120,
+          175,
+          "smoke"
+        ],
+        [
+          126,
+          102,
+          172,
+          191,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0016.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          80,
+          96,
+          145,
+          204,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0018.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          81,
+          78,
+          129,
+          145,
+          "smoke"
+        ],
+        [
+          38,
+          143,
+          91,
+          219,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0024.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          143,
+          97,
+          205,
+          201,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0011.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0073.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          131,
+          67,
+          184,
+          147,
+          "smoke"
+        ],
+        [
+          76,
+          106,
+          128,
+          217,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0016.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0065.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0015.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          86,
+          105,
+          141,
+          196,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0092.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          131,
+          124,
+          173,
+          227,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0000.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0005.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          105,
+          82,
+          170,
+          164,
+          "smoke"
+        ],
+        [
+          131,
+          110,
+          186,
+          190,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0008.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          64,
+          0,
+          114,
+          142,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0030.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          102,
+          63,
+          143,
+          161,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0042.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          52,
+          83,
+          92,
+          203,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0023.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          132,
+          90,
+          205,
+          165,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0045.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          139,
+          74,
+          197,
+          181,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0096.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          88,
+          58,
+          131,
+          178,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0049.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0038.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0027.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0093.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          63,
+          90,
+          122,
+          190,
+          "smoke"
+        ],
+        [
+          116,
+          62,
+          159,
+          165,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0064.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          158,
+          77,
+          203,
+          181,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0088.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          157,
+          127,
+          206,
+          209,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0011.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          127,
+          140,
+          189,
+          215,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0086.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          72,
+          49,
+          134,
+          170,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0050.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          57,
+          65,
+          101,
+          161,
+          "smoke"
+        ],
+        [
+          138,
+          86,
+          180,
+          153,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0054.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          106,
+          117,
+          162,
+          183,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0035.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          166,
+          85,
+          222,
+          178,
+          "smoke"
+        ],
+        [
+          152,
+          114,
+          211,
+          170,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0064.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0076.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          159,
+          145,
+          206,
+          215,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0069.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          157,
+          23,
+          199,
+          123,
+          "smoke"
+        ],
+        [
+          108,
+          69,
+          158,
+          182,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0080.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0044.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          138,
+          39,
+          203,
+          157,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0076.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          87,
+          110,
+          140,
+          191,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0059.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0014.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          166,
+          73,
+          210,
+          138,
+          "smoke"
+        ],
+        [
+          68,
+          162,
+          104,
+          230,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0032.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          132,
+          61,
+          221,
+          190,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0039.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          142,
+          125,
+          216,
+          204,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0063.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          96,
+          134,
+          176,
+          213,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0090.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          168,
+          31,
+          219,
+          150,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0002.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          53,
+          62,
+          115,
+          161,
+          "smoke"
+        ],
+        [
+          93,
+          132,
+          131,
+          219,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0031.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          91,
+          38,
+          136,
+          155,
+          "smoke"
+        ],
+        [
+          138,
+          97,
+          179,
+          182,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0089.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0062.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0006.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0053.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          139,
+          52,
+          190,
+          138,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0025.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0054.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0041.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0039.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0037.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0022.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0082.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          94,
+          46,
+          153,
+          144,
+          "smoke"
+        ],
+        [
+          161,
+          106,
+          204,
+          209,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0030.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0021.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          62,
+          149,
+          125,
+          223,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0077.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          64,
+          52,
+          140,
+          162,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0010.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0069.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0034.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0019.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0061.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          144,
+          81,
+          217,
+          171,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0047.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0030.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          67,
+          86,
+          118,
+          195,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0066.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          83,
+          73,
+          135,
+          158,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0020.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          66,
+          150,
+          110,
+          226,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0009.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          66,
+          6,
+          125,
+          149,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0058.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          107,
+          77,
+          156,
+          190,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0036.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          40,
+          96,
+          111,
+          192,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0013.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0012.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0009.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          136,
+          156,
+          204,
+          220,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0018.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0083.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          104,
+          125,
+          140,
+          216,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0086.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          75,
+          104,
+          125,
+          189,
+          "smoke"
+        ],
+        [
+          42,
+          109,
+          91,
+          219,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0070.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          135,
+          66,
+          190,
+          175,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0042.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          76,
+          81,
+          132,
+          182,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0023.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          58,
+          74,
+          98,
+          193,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0003.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0017.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          105,
+          54,
+          156,
+          143,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0019.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          102,
+          104,
+          161,
+          174,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0090.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          48,
+          100,
+          105,
+          166,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0094.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0096.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0043.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0026.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          41,
+          97,
+          105,
+          192,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0043.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          41,
+          82,
+          86,
+          164,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0088.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0028.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          114,
+          149,
+          149,
+          215,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0008.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0057.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          74,
+          38,
+          132,
+          168,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0056.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          87,
+          54,
+          143,
+          156,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0068.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          92,
+          126,
+          155,
+          208,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0029.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          89,
+          131,
+          143,
+          217,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0017.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          73,
+          112,
+          120,
+          200,
+          "smoke"
+        ],
+        [
+          88,
+          136,
+          131,
+          225,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0067.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0066.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          121,
+          71,
+          187,
+          158,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0087.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          99,
+          78,
+          172,
+          152,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0038.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          91,
+          85,
+          138,
+          172,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0032.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0035.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          67,
+          54,
+          116,
+          164,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0055.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          152,
+          154,
+          191,
+          225,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0028.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          117,
+          87,
+          177,
+          191,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0024.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0008.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          47,
+          132,
+          92,
+          207,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0099.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0028.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0075.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0063.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0029.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0049.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          162,
+          46,
+          226,
+          159,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0097.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0015.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          73,
+          69,
+          138,
+          181,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0044.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0038.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          157,
+          122,
+          219,
+          186,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0083.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0075.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          120,
+          29,
+          177,
+          144,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0047.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          125,
+          61,
+          177,
+          151,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0033.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0036.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0056.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0098.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          123,
+          108,
+          189,
+          200,
+          "smoke"
+        ],
+        [
+          144,
+          121,
+          195,
+          222,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0070.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0057.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0067.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          140,
+          85,
+          188,
+          182,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0084.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          145,
+          133,
+          209,
+          212,
+          "smoke"
+        ],
+        [
+          163,
+          127,
+          199,
+          215,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0098.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          52,
+          120,
+          112,
+          198,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0048.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          130,
+          58,
+          199,
+          167,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0040.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          88,
+          76,
+          173,
+          198,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0065.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          151,
+          26,
+          217,
+          136,
+          "smoke"
+        ],
+        [
+          79,
+          97,
+          125,
+          183,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0075.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          83,
+          121,
+          136,
+          204,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0080.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          147,
+          60,
+          208,
+          139,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0060.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          154,
+          59,
+          203,
+          170,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0020.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          50,
+          68,
+          102,
+          152,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0068.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0059.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          111,
+          68,
+          170,
+          167,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0001.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0040.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0041.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          93,
+          32,
+          158,
+          140,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0005.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          92,
+          23,
+          150,
+          145,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0071.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          133,
+          68,
+          205,
+          172,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0097.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          135,
+          115,
+          186,
+          206,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0051.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          144,
+          132,
+          186,
+          224,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0087.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          92,
+          72,
+          145,
+          153,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0052.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          89,
+          88,
+          142,
+          193,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0025.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          55,
+          63,
+          106,
+          184,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0022.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          84,
+          77,
+          133,
+          164,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0007.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          95,
+          116,
+          155,
+          208,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0004.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          83,
+          106,
+          163,
+          178,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0072.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          50,
+          82,
+          122,
+          163,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0053.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          157,
+          136,
+          206,
+          233,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0078.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          53,
+          125,
+          119,
+          225,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0079.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          55,
+          113,
+          137,
+          202,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0083.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          108,
+          72,
+          169,
+          176,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0051.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          49,
+          53,
+          124,
+          172,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0074.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          94,
+          16,
+          150,
+          145,
+          "smoke"
+        ],
+        [
+          125,
+          107,
+          188,
+          207,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0085.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          133,
+          128,
+          172,
+          209,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0073.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          152,
+          57,
+          214,
+          168,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0022.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          43,
+          97,
+          96,
+          167,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0024.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          51,
+          106,
+          109,
+          228,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0017.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0094.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          128,
+          27,
+          181,
+          179,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0093.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          47,
+          76,
+          118,
+          192,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0012.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          61,
+          99,
+          133,
+          185,
+          "smoke"
+        ],
+        [
+          116,
+          69,
+          156,
+          150,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0046.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          45,
+          42,
+          111,
+          139,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0070.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          173,
+          54,
+          227,
+          149,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0089.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          172,
+          28,
+          225,
+          120,
+          "smoke"
+        ],
+        [
+          33,
+          92,
+          93,
+          201,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0084.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0099.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          150,
+          106,
+          209,
+          214,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0073.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0033.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          91,
+          83,
+          147,
+          192,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0049.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          121,
+          132,
+          177,
+          223,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0042.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0048.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          52,
+          112,
+          108,
+          179,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0078.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0039.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          167,
+          113,
+          224,
+          214,
+          "smoke"
+        ],
+        [
+          56,
+          153,
+          95,
+          215,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0085.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0001.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          126,
+          96,
+          188,
+          193,
+          "smoke"
+        ],
+        [
+          108,
+          128,
+          169,
+          226,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0077.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          109,
+          83,
+          161,
+          184,
+          "smoke"
+        ],
+        [
+          122,
+          121,
+          161,
+          228,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0013.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          139,
+          47,
+          199,
+          133,
+          "smoke"
+        ]
+      ]
+    }
+  ],
+  "val": [
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0050.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0048.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0095.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0061.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          81,
+          74,
+          150,
+          165,
+          "smoke"
+        ],
+        [
+          146,
+          111,
+          190,
+          191,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0053.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0044.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          131,
+          125,
+          197,
+          205,
+          "smoke"
+        ],
+        [
+          61,
+          100,
+          104,
+          181,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0002.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          114,
+          70,
+          170,
+          187,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0055.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0010.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          50,
+          61,
+          94,
+          140,
+          "smoke"
+        ],
+        [
+          71,
+          125,
+          124,
+          224,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0009.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0063.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          56,
+          101,
+          109,
+          181,
+          "smoke"
+        ],
+        [
+          81,
+          123,
+          147,
+          210,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0068.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          172,
+          100,
+          206,
+          176,
+          "smoke"
+        ],
+        [
+          50,
+          93,
+          104,
+          159,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0058.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0092.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          132,
+          29,
+          207,
+          134,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0098.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0078.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          87,
+          52,
+          140,
+          165,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0059.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          41,
+          56,
+          108,
+          164,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0019.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          154,
+          44,
+          228,
+          146,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0082.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          135,
+          38,
+          183,
+          149,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0006.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          97,
+          100,
+          145,
+          178,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0010.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          85,
+          75,
+          142,
+          189,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0076.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0029.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          135,
+          132,
+          213,
+          205,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0000.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          51,
+          92,
+          93,
+          193,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0093.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0081.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          96,
+          41,
+          159,
+          153,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0057.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          81,
+          88,
+          139,
+          180,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0027.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          126,
+          58,
+          185,
+          180,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0021.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          141,
+          111,
+          191,
+          171,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0045.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          63,
+          120,
+          116,
+          219,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0026.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0079.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0050.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          72,
+          52,
+          140,
+          158,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0045.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0091.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          124,
+          127,
+          177,
+          237,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0014.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          97,
+          114,
+          159,
+          202,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0065.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          98,
+          80,
+          140,
+          183,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0085.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          150,
+          71,
+          198,
+          165,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0037.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          98,
+          105,
+          172,
+          207,
+          "smoke"
+        ],
+        [
+          131,
+          49,
+          167,
+          159,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0034.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          118,
+          67,
+          158,
+          151,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0056.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          119,
+          40,
+          184,
+          161,
+          "smoke"
+        ],
+        [
+          98,
+          157,
+          144,
+          233,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0094.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          153,
+          106,
+          213,
+          196,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0007.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0031.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0062.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          49,
+          60,
+          103,
+          149,
+          "smoke"
+        ],
+        [
+          137,
+          77,
+          194,
+          171,
+          "fire"
+        ]
+      ]
+    }
+  ],
+  "test": [
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0021.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0007.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          145,
+          79,
+          217,
+          205,
+          "smoke"
+        ],
+        [
+          96,
+          110,
+          134,
+          217,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0091.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0000.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          76,
+          111,
+          135,
+          192,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0033.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          160,
+          41,
+          213,
+          139,
+          "smoke"
+        ],
+        [
+          92,
+          72,
+          128,
+          182,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0086.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0052.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0051.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0032.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          86,
+          111,
+          121,
+          236,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0060.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0087.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0020.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0002.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0052.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          122,
+          98,
+          171,
+          188,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0092.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0055.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          146,
+          106,
+          214,
+          177,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0074.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0072.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          159,
+          69,
+          213,
+          208,
+          "smoke"
+        ],
+        [
+          81,
+          121,
+          124,
+          192,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0097.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          50,
+          150,
+          104,
+          221,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0034.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          53,
+          96,
+          105,
+          197,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0082.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0095.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          148,
+          54,
+          207,
+          160,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0023.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0001.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          150,
+          89,
+          205,
+          191,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0011.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          161,
+          109,
+          196,
+          216,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0089.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          126,
+          62,
+          161,
+          185,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0006.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          101,
+          79,
+          153,
+          202,
+          "smoke"
+        ],
+        [
+          80,
+          69,
+          132,
+          157,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0069.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          95,
+          93,
+          169,
+          200,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0047.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          115,
+          88,
+          175,
+          172,
+          "smoke"
+        ],
+        [
+          123,
+          86,
+          182,
+          162,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0071.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          41,
+          62,
+          100,
+          174,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0067.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          46,
+          46,
+          98,
+          144,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0054.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          86,
+          88,
+          152,
+          208,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0095.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          117,
+          150,
+          159,
+          223,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0080.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          95,
+          86,
+          168,
+          194,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0091.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          166,
+          91,
+          230,
+          193,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0004.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          71,
+          125,
+          119,
+          228,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0018.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          60,
+          75,
+          122,
+          159,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0014.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/normal/normal_0071.jpg",
+      "label_name": "normal",
+      "label_idx": 0,
+      "boxes": []
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0031.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          165,
+          87,
+          216,
+          159,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0096.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          107,
+          40,
+          180,
+          136,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0027.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          86,
+          100,
+          145,
+          199,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/fire/fire_0040.jpg",
+      "label_name": "fire",
+      "label_idx": 1,
+      "boxes": [
+        [
+          115,
+          104,
+          161,
+          180,
+          "fire"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0074.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          78,
+          82,
+          121,
+          204,
+          "smoke"
+        ]
+      ]
+    },
+    {
+      "path": "/Users/harshvardhansingh/cse471/data/raw/smoke/smoke_0043.jpg",
+      "label_name": "smoke",
+      "label_idx": 2,
+      "boxes": [
+        [
+          119,
+          56,
+          186,
+          166,
+          "smoke"
+        ]
+      ]
+    }
+  ]
+}

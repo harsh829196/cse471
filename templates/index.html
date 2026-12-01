@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fire &amp; Smoke Detection System — CV &amp; Deep Learning Console</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 1 1-10 0c0-2.1.9-3.9 2.2-5.3.2 1.6 1.3 2.6 2.3 2.8-.6-2.4-.2-5.1.5-7.5z"/>
+        </svg>
+      </div>
+      <div>
+        <h1>PyroSight CV</h1>
+        <p class="subtitle">OpenCV Preprocessing &bull; Feature Extraction &bull; Deep-Learning Detection</p>
+      </div>
+    </div>
+
+    <nav class="tab-nav" role="tablist">
+      <button class="tab-btn active" data-tab="lab" role="tab" aria-selected="true">Detection Lab</button>
+      <button class="tab-btn" data-tab="live" role="tab" aria-selected="false">Live Camera</button>
+      <button class="tab-btn" data-tab="eval" role="tab" aria-selected="false">Model Evaluation</button>
+    </nav>
+
+    <div class="status-cluster">
+      <span id="device-badge" class="pill pill-neutral">Device: --</span>
+      <span id="global-alert-pill" class="pill pill-safe">READY</span>
+    </div>
+  </header>
+
+  <div class="workspace">
+    <!-- Control Sidebar -->
+    <aside class="sidebar">
+      <section class="panel">
+        <h2 class="panel-title">Model &amp; Thresholds</h2>
+        <div class="control-group">
+          <label for="checkpoint-select">Checkpoint</label>
+          <select id="checkpoint-select"></select>
+        </div>
+        <div class="control-group">
+          <div class="label-row">
+            <label for="conf-slider">Confidence Threshold</label>
+            <span id="conf-value" class="mono-val">0.45</span>
+          </div>
+          <input id="conf-slider" type="range" min="0.15" max="0.95" step="0.05" value="0.45" />
+        </div>
+        <div class="control-group">
+          <div class="label-row">
+            <label for="nms-slider">NMS IoU Threshold</label>
+            <span id="nms-value" class="mono-val">0.35</span>
+          </div>
+          <input id="nms-slider" type="range" min="0.10" max="0.85" step="0.05" value="0.35" />
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel-title">OpenCV Preprocessing</h2>
+        <div class="control-group">
+          <label for="denoise-select">Denoising Filter</label>
+          <select id="denoise-select">
+            <option value="bilateral" selected>Bilateral (Edge-Preserving)</option>
+            <option value="gaussian">Gaussian Blur</option>
+            <option value="median">Median Filter</option>
+            <option value="none">None</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <div class="label-row">
+            <label for="clahe-slider">CLAHE Clip Limit</label>
+            <span id="clahe-value" class="mono-val">2.0</span>
+          </div>
+          <input id="clahe-slider" type="range" min="0.5" max="6.0" step="0.5" value="2.0" />
+        </div>
+        <label class="toggle-row">
+          <input id="wb-toggle" type="checkbox" checked />
+          <span>Gray-World White Balance</span>
+        </label>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel-title">Quick Test Samples</h2>
+        <div class="sample-filter-row">
+          <button class="filter-chip active" data-filter="all">All</button>
+          <button class="filter-chip" data-filter="fire">Fire</button>
+          <button class="filter-chip" data-filter="smoke">Smoke</button>
+          <button class="filter-chip" data-filter="normal">Normal</button>
+        </div>
+        <div id="sample-gallery" class="sample-gallery">
+          <div class="empty-hint">Loading sample images...</div>
+        </div>
+      </section>
+    </aside>
+
+    <!-- Main Dynamic Content -->
+    <main class="main-content">
+      <div id="error-banner" class="error-banner hidden" role="alert"></div>
+
+      <!-- TAB 1: DETECTION LAB -->
+      <section id="tab-lab" class="tab-panel active">
+        <div class="upload-bar" id="drop-zone">
+          <input id="file-input" type="file" accept="image/*" hidden />
+          <div class="upload-copy">
+            <strong>Drop an image here</strong> or
+            <button id="browse-btn" class="btn btn-primary" type="button">Browse Image</button>
+            <span class="hint">Supports JPG, PNG, BMP, WEBP &mdash; or click any sample on the left</span>
+          </div>
+          <div class="upload-actions">
+            <label class="toggle-row compact">
+              <input id="show-boxes-toggle" type="checkbox" checked />
+              <span>Show Boxes</span>
+            </label>
+            <button id="rerun-btn" class="btn btn-secondary" type="button" disabled>Re-run</button>
+          </div>
+        </div>
+
+        <div class="lab-grid">
+          <!-- Interactive Canvas Viewport -->
+          <div class="card viewport-card">
+            <div class="card-header">
+              <h3>Localized Detection Viewport</h3>
+              <span id="latency-badge" class="mono-pill">-- ms</span>
+            </div>
+            <div class="canvas-wrap">
+              <canvas id="detection-canvas"></canvas>
+              <div id="canvas-placeholder" class="canvas-placeholder">
+                Upload an image or choose a sample to run OpenCV preprocessing &amp; deep-learning detection.
+              </div>
+              <div id="loading-overlay" class="loading-overlay hidden">
+                <div class="spinner"></div>
+                <span>Running OpenCV + Deep Model...</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Predictions & Detections -->
+          <div class="card telemetry-card">
+            <div class="card-header">
+              <h3>Classification &amp; Confidence</h3>
+              <span id="pred-badge" class="status-tag status-neutral">IDLE</span>
+            </div>
+
+            <div class="prob-list" id="prob-list">
+              <div class="prob-row" data-cls="fire">
+                <div class="prob-label"><span>FIRE</span><span class="prob-pct">0.0%</span></div>
+                <div class="prob-track"><div class="prob-fill fill-fire" style="width: 0%"></div></div>
+              </div>
+              <div class="prob-row" data-cls="smoke">
+                <div class="prob-label"><span>SMOKE</span><span class="prob-pct">0.0%</span></div>
+                <div class="prob-track"><div class="prob-fill fill-smoke" style="width: 0%"></div></div>
+              </div>
+              <div class="prob-row" data-cls="normal">
+                <div class="prob-label"><span>NORMAL</span><span class="prob-pct">0.0%</span></div>
+                <div class="prob-track"><div class="prob-fill fill-normal" style="width: 0%"></div></div>
+              </div>
+            </div>
+
+            <div class="mini-stats">
+              <div class="stat-box">
+                <span class="stat-label">ROI Proposals</span>
+                <strong id="stat-proposals">0</strong>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">Confirmed Boxes</span>
+                <strong id="stat-boxes">0</strong>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">Resolution</span>
+                <strong id="stat-res">--</strong>
+              </div>
+            </div>
+
+            <h4 class="subhead">Detected Regions</h4>
+            <div id="detections-list" class="detections-list">
+              <div class="empty-hint">No active detections yet.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- OpenCV Preprocessing Stages -->
+        <div class="card">
+          <div class="card-header">
+            <h3>OpenCV Preprocessing &amp; ROI Segmentation Pipeline</h3>
+            <span class="hint">Real-time output from resize, denoise, CLAHE, YCrCb &amp; HSV masks</span>
+          </div>
+          <div id="opencv-grid" class="opencv-grid">
+            <div class="empty-hint">Run detection on an image to inspect intermediate OpenCV stages.</div>
+          </div>
+        </div>
+
+        <!-- Handcrafted OpenCV Features -->
+        <div class="card">
+          <div class="card-header">
+            <h3>Extracted OpenCV Handcrafted Features</h3>
+            <span class="hint">Color ratios, gradient energy, sharpness &amp; contour geometry</span>
+          </div>
+          <div id="features-grid" class="features-grid">
+            <div class="empty-hint">Feature telemetry will populate after inference.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: LIVE CAMERA -->
+      <section id="tab-live" class="tab-panel">
+        <div class="card">
+          <div class="card-header">
+            <h3>Real-Time Webcam Fire &amp; Smoke Monitor</h3>
+            <div class="live-controls">
+              <label class="inline-label">
+                Interval (ms)
+                <input id="live-interval" type="number" min="150" max="2000" step="50" value="350" />
+              </label>
+              <button id="start-cam-btn" class="btn btn-primary" type="button">Start Camera</button>
+              <button id="stop-cam-btn" class="btn btn-danger" type="button" disabled>Stop</button>
+            </div>
+          </div>
+          <div class="live-layout">
+            <div class="canvas-wrap live-wrap">
+              <video id="webcam-video" autoplay playsinline muted class="hidden"></video>
+              <canvas id="live-canvas"></canvas>
+              <div id="live-placeholder" class="canvas-placeholder">
+                Click <strong>Start Camera</strong> to stream frames from your webcam to the Flask detector API.
+              </div>
+            </div>
+            <div class="live-side">
+              <div class="stat-box wide">
+                <span class="stat-label">Live Frame Status</span>
+                <strong id="live-status-text">STOPPED</strong>
+              </div>
+              <div class="stat-box wide">
+                <span class="stat-label">Round-Trip Latency</span>
+                <strong id="live-latency-text">-- ms</strong>
+              </div>
+              <h4 class="subhead">Incident Event Log</h4>
+              <ul id="incident-log" class="incident-log">
+                <li class="empty-hint">No events recorded.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: MODEL EVALUATION -->
+      <section id="tab-eval" class="tab-panel">
+        <div class="card">
+          <div class="card-header">
+            <h3>Held-Out Test Set Benchmark Comparison</h3>
+            <button id="refresh-eval-btn" class="btn btn-secondary" type="button">Refresh Metrics</button>
+          </div>
+          <div id="eval-summary-cards" class="eval-cards"></div>
+          <div class="table-wrap">
+            <table id="eval-table" class="eval-table">
+              <thead>
+                <tr>
+                  <th>Model</th>
+                  <th>Accuracy</th>
+                  <th>Macro Precision</th>
+                  <th>Macro Recall</th>
+                  <th>Macro F1</th>
+                  <th>ROC-AUC</th>
+                  <th>Latency (ms/img)</th>
+                  <th>FPS</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td colspan="8" class="empty-hint">Loading evaluation report...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Generated Evaluation Plots &amp; Diagnostics</h3>
+            <span class="hint">Click any plot to inspect full size</span>
+          </div>
+          <div id="plots-grid" class="plots-grid">
+            <div class="empty-hint">Loading plots...</div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Plot Lightbox Modal -->
+  <div id="plot-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <span id="modal-title">Plot Preview</span>
+        <button id="modal-close" class="btn btn-secondary" type="button">Close</button>
+      </div>
+      <img id="modal-img" src="" alt="Evaluation plot preview" />
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
